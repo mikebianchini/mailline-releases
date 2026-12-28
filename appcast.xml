@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>MailLine Updates</title>
+    <link>https://github.com/mikebianchini/mailline-releases</link>
+    <description>Automatic macOS updates for MailLine.</description>
+    <language>en</language>
+    <item>
+      <title>MailLine 1.0.13</title>
+      <pubDate>Mon, 28 Dec 2026 05:56:19 GMT</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>1.0.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://raw.githubusercontent.com/mikebianchini/mailline-releases/main/releases/MailLine-1.0.13.zip"
+        sparkle:edSignature="+Mwv72CzpIGOTkw1hMyT7J94XEFJ2G9v657pXY63WWBhEhugOCXezOMYiU0iQWCkrlq6nOusvHpeY3SNIk4jAw=="
+        length="2197110"
+        type="application/octet-stream" />
+    </item>
+  </channel>
+</rss>
