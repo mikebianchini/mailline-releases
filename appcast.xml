@@ -6,15 +6,15 @@
     <description>Automatic macOS updates for MailLine.</description>
     <language>en</language>
     <item>
-      <title>MailLine 1.0.53</title>
-      <pubDate>Tue, 29 Dec 2026 03:14:26 GMT</pubDate>
-      <sparkle:version>53</sparkle:version>
-      <sparkle:shortVersionString>1.0.53</sparkle:shortVersionString>
+      <title>MailLine 1.0.55</title>
+      <pubDate>Tue, 29 Dec 2026 03:24:24 GMT</pubDate>
+      <sparkle:version>55</sparkle:version>
+      <sparkle:shortVersionString>1.0.55</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://raw.githubusercontent.com/mikebianchini/mailline-releases/main/releases/MailLine-1.0.53.zip"
-        sparkle:edSignature="LH5xamk+fzrABCyi9QK5X+uEFq9gmPELNpiB0EqBsPOZX8OPwpQqSmmO5xG/zKB/yz78z7MKAF/digjIspllBw=="
-        length="2857752"
+        url="https://raw.githubusercontent.com/mikebianchini/mailline-releases/main/releases/MailLine-1.0.55.zip"
+        sparkle:edSignature="KE0aqfOLwn9hLJO0e4NjmgmVOPpIRc6GYFGmmmU1waCAkLobsFfOcm0LpNCsFwz9/XguIqsqUHYtf/OY5oCQDA=="
+        length="2864684"
         type="application/octet-stream" />
     </item>
   </channel>
